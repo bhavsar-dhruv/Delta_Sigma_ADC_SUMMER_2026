@@ -1,8 +1,6 @@
 
 
----
 
-```markdown
 # 20-bit Delta-Sigma ADC & RTL Decimation Filter Design
 
 ## Overview
@@ -95,28 +93,3 @@ vvp cic_sim
 
 ---
 
-## 📊 Summary of Final Selected Architecture
-
-| Parameter | Selected Design Specification |
-| --- | --- |
-| **Modulator Architecture** | 2nd-Order Single-Loop (CRFB Topology)
-
- |
-| **Modulator Clock ($f_{s\_mod}$)** | $2.048 \text{ MHz}$<br> |
-| **Oversampling Ratio ($R / \text{OSR}$)** | $512$ (Output Nyquist Rate = $2000 \text{ Hz}$)
-
- |
-| **Decimation Filter Structure** | Single-Stage 3rd-Order CIC ($N=3$)
-
- |
-| **Internal Register Width** | $28 \text{ bits}$ (Hogenauer growth $N \log_2(R) = 27$ bits)
-
- |
-| **Output Word Resolution** | $20 \text{ bits}$ signed
-
- |
-| **Achieved Resolution** | **$18.20 - 20.00 \text{ ENOB}$**<br> |
-
-```
-
-```
